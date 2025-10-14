@@ -1,0 +1,167 @@
+html,
+body,
+#root,
+.app,
+.content{
+  height: 100%;
+  width: 100%;
+  font-family: sans-serif;
+  margin: 0px;
+  padding: 0px;  
+}
+
+#root{
+  background-color : #eee;
+}
+
+html {
+  font-size: 14px;
+}
+
+.app{
+  display: flex;
+  position: relative;  
+}
+
+::-webkit-scrollbar{
+  width: 10px;
+}
+
+::-webkit-scrollbar-track{
+  background: #e0e0e0;
+}
+
+::-webkit-scrollbar-thumb{
+  background: #888;
+}
+
+::-webkit-scrollbar-track:hover{
+  background: #555;
+}
+
+#tabMenuMaster .p-menuitem-link{
+    display: flex;
+    align-items: center;
+}
+
+
+#tabMenuMaster .p-menuitem-text {
+  margin-left: 4px; /* Adicione espaçamento entre o ícone e o texto */
+}
+
+.table-danger {
+  background-color: #ffdddd !important;
+}
+
+.table-warning{
+  background-color: #FFEEBA !important;
+}
+
+.table-success{
+  background-color: #C3E6CB !important;
+}
+
+.table-primary{
+  background-color: #B8DAFF !important;
+}
+
+.table-secondary{
+  background-color: #D6D8DB !important;
+}
+
+.table-info{
+  background-color: #BEE5EB !important;
+}
+
+.table-dark{
+  background-color: #C6C8CA !important;
+}
+
+.p-datatable .p-datatable-thead th {
+  background-color: var(--surface-900);
+  color: white;
+}
+
+.p-datatable .p-datatable-tfoot td {
+  background-color: var(--surface-500);  
+  color: white;
+}
+
+.div-frame{
+  height: 300px !important;
+}
+
+.p-datatable .p-datatable-tbody tr.p-row-odd{
+  background: var(--surface-200);
+}
+
+.dialog-full{  
+  width: 100vw;
+  height: 100vh;
+  max-height: 100%;
+  max-width: 100%;
+  left: 0px !important;
+  top: 0px !important;
+  padding: 0px !important;
+}
+
+.select-multistate div[data-pc-section="checkboxcontainer"] {
+  display: none;  
+}
+
+.btn-tiny{
+  padding: 3px;
+  height: 26px;
+  width: 26px;
+}
+
+
+.card-view{
+  padding: 1px !important;
+  width: 100%;
+  height: 100%;
+  font-size: 24px;
+  /* background: red !important; */
+}
+
+.p-card, .p-tabview-panels{
+  background: #eee;
+}
+
+.card-view .p-card-body{
+  padding: 10px;  
+}
+
+.card-view .p-card-title{
+  text-align: center;
+}
+
+.card-view .p-card-content{
+  text-align: center;
+  padding: 10px;
+}
+
+.semana-select .p-button{  
+  padding: 6px;
+  border-right: 1px solid white;
+}
+
+/* Alinha verticalmente o botão do olho no centro do input */
+.p-password {
+  position: relative;  
+}
+
+.p-password .p-password-input {
+  padding-right: 2.5rem; /* espaço pro ícone não sobrepor o texto */
+}
+
+.p-password .p-icon {
+  position: absolute;
+  right: .75rem;
+  top: 50%;
+}
+
+.fieldset-group .p-fieldset-legend {
+  background-color: #dedede;
+  padding: 0.5rem;
+}

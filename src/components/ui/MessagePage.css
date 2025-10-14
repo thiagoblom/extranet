@@ -1,0 +1,74 @@
+/* Estilo base para todos os tipos */
+.dialog-box {
+  background-color: #fff;
+  /* border-radius: 10px; */
+  padding: 10px;
+  text-align: center;
+  width: 100%;
+  /* box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); */
+}
+
+/* Ícones */
+.dialog-icon {
+  margin-bottom: 20px;
+  font-size: 48px;
+}
+
+/* Estilos para títulos */
+.dialog-title {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.error-title {
+  color: #d9534f; /* Vermelho */
+}
+
+.success-title {
+  color: #5cb85c; /* Verde */
+}
+
+.info-title {
+  color: #5bc0de; /* Azul */
+}
+
+.alert-title {
+  color: #f0ad4e; /* Laranja */
+}
+
+/* Estilos para textos */
+.dialog-text {
+  font-size: 16px;
+  color: #6c757d;
+  margin-bottom: 20px;
+}
+
+/* Botões */
+.dialog-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+}
+
+.error-btn {
+  background-color: #d9534f;
+}
+
+.success-btn {
+  background-color: #5cb85c;
+}
+
+.info-btn {
+  background-color: #5bc0de;
+}
+
+.alert-btn {
+  background-color: #f0ad4e;
+}
+
+.dialog-btn:hover {
+  opacity: 0.9;
+}

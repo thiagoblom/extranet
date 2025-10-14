@@ -1,0 +1,237 @@
+:root{
+  --largura-min: 40px;
+  --largura-max: 160px;
+  --menu-color: #2c3e50;
+}
+
+.btn-pin{
+  width: 33px;
+  height: 33px;
+  margin-right: 0px;
+  margin-top: 11px;
+  color: white;
+}
+
+mark {
+  background: #ffe58f;
+  color: inherit;
+  padding: 0 2px;
+  border-radius: 3px;
+}
+
+
+.btn-search{
+  /* width: 33px;
+  height: 33px; */
+  /* margin-right: 8px;
+  margin-top: 11px; */
+  align-items: center;
+  color: white;
+}
+
+.img-logo{
+  width:54px;
+  height: 54px;
+  background: white;
+  border-radius: 10px;
+  margin-left: calc(50% - 27px);
+  margin-top: 3px;
+}
+
+.close-tab-button{
+  background: transparent;
+}
+
+.tab-menu{
+  padding: 0px;
+  height: 50px;
+  align-content: center;
+}
+
+.tab-menu .p-tabmenuitem{
+  margin: 0px;
+}
+
+.tab-header{
+  display: flex;
+  padding: 0px;
+  height: 20px;  
+  align-items: center;  
+  bottom: 0px;
+}
+
+.p-highlight .icon-close{
+  display: inline;
+}
+
+.icon-close{
+  display: none;
+}
+
+#spanVersion {
+  color: #2C3E50;
+  bottom: 10px;
+  right: 10px;
+  position: fixed;
+}
+
+.spanVersion{
+  color: white;
+  left: 60px;
+  text-align: right;
+}
+
+.main-menu-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.main-content {
+  display: flex;
+  flex: 1;
+  overflow: hidden;  
+}
+
+.main-menu {    
+  margin-top: 0px;
+  width: 180px;
+  border-right: 1px solid #ccc;    
+  flex-shrink: 0;
+}
+
+.content-panel {  
+  /* background: url("/public/assets/images/marca_dagua.png") center center no-repeat;
+  background-size: contain;  
+  opacity: 0.5; */  
+  position: relative;  
+  flex: 1;
+  padding-left: 2px;
+  padding-right: 2px;  
+  margin-bottom: 30px;
+}
+
+.menu-bar{
+  background: var(--menu-color);
+  height: 60px;  
+  color: white;
+  flex-shrink: 0;
+  margin: -1px;
+  border-radius: 0px;  
+}
+
+.menu-wrapper {
+  display: flex;
+  height: 100vh;
+}
+
+.menu-container {
+  position: relative;
+  /* transition: width 0.3s ease; */
+  overflow: hidden;
+  background-color: var(--menu-color);
+  width: var(--largura-min);
+}
+
+.collapsed .p-tieredmenu-root-list > li > div > a > span{
+  display: none;
+}
+
+.p-menuitem-link{
+  padding: 10px 7px 10px 7px;
+  margin-right: 5px;
+}
+
+.p-menuitem-content{
+  height: 36px;
+}
+
+.p-tabmenu .p-tabmenu-nav {
+  background: none;
+  border: 0px !important;
+}
+
+.p-tieredmenu{  
+  position: fixed;
+  width: var(--largura-min);
+  z-index: 999 !important;
+}
+
+.expanded{
+  width: var(--largura-max);
+}
+
+.expanded .p-tieredmenu{
+  width: var(--largura-max);
+}
+
+.p-tieredmenu .p-submenu-list li{
+  width: var(--largura-max);
+}
+
+.input-search{
+  width: 100%;  
+  height: 30px;
+  background: transparent;
+  border: 0px;
+  border-bottom: 1px solid white;
+  color: white;
+}
+
+.search-results {
+  margin-top: 4px;
+  margin-bottom: 10px;
+  padding: 0;
+  list-style: none;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  /* max-height: 200px; */
+  overflow-y: auto;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.search-result-item {
+  padding: 8px 12px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #333;
+  transition: background-color 0.2s ease;
+}
+
+.search-result-item:hover {
+  background-color: #f0f0f0; /* Cor de destaque */
+}
+
+.collapsed .div-search{
+  display: none;
+}
+
+.full-height-dropdown {
+    z-index: 999;
+    max-height: 600px;
+    overflow-y: auto;
+}
+
+.full-height-dropdown .p-dropdown-items-wrapper,.p-multiselect-items-wrapper{
+    height: calc(100% - 62px);
+    max-height: 100% !important; 
+}
+
+.panel-primary .p-panel-header{
+  background: var(--primary-color);
+  color: white;
+}
+
+.panel-red .p-panel-header{
+  background: var(--red-400);
+}
+
+.panel-gray .p-panel-header{
+  background: var(--surface-300);
+}
+
+.panel-gray .p-panel-content{
+  background: var(--surface-100);
+}

@@ -1,0 +1,104 @@
+.login-page {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+}
+
+.login-left {
+    flex: 1;
+    background-color: #f5f5f5;
+    
+    background-repeat: no-repeat;
+    background-size: cover; /* ou cover, dependendo do efeito desejado */
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    transition: all 1s ease;
+}
+
+.login-right {    
+    flex: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #007ad9;
+    transition: all 1s ease;
+    overflow: hidden;
+}
+
+.login-logo {
+    max-width: 80%;
+    max-height: 80%;
+}
+
+.erro{
+    font-size: 25px;
+    margin-bottom: 10px;
+    color: red;
+}
+
+.login-form {
+    width: 80%;
+    max-width: 400px;
+    opacity: 0;
+    color: white;
+    transform: translateX(100%);
+    transition: opacity 500ms ease, transform 500ms ease;    
+}
+
+.login-form h2 {
+    margin-bottom: 2rem;    
+    text-align: center;
+}
+
+.p-field {
+    margin-bottom: 1.5rem;
+    width: 80%;
+}
+
+.p-field-checkbox {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.login-page.animating .login-left {
+    flex: 1;
+}
+
+.login-page.animating .login-right {
+    flex: 0;
+}
+
+.login-page:not(.animating) .login-left {
+    flex: 6;
+}
+
+.login-page:not(.animating) .login-right {
+    flex: 4;
+}
+
+.login-page:not(.animating) .login-form {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+
+#background-login {
+    --s: 300px; /* control the size*/
+    --c1: #b9b9b9;
+    --c2: #dcdcdc;
+    --c3: #fafafa;
+    
+    background:
+      conic-gradient(from 75deg,var(--c1)   15deg ,var(--c2) 0 30deg ,#0000 0 180deg,
+                                var(--c2) 0 195deg,var(--c1) 0 210deg,#0000 0) 
+         calc(0.5*var(--s)) calc(0.5*var(--s)/0.577),
+      conic-gradient(var(--c1)   30deg ,var(--c3) 0 75deg ,var(--c1) 0 90deg, var(--c2) 0 105deg,
+                     var(--c3) 0 150deg,var(--c2) 0 180deg,var(--c3) 0 210deg,var(--c1) 0 256deg,
+                     var(--c2) 0 270deg,var(--c1) 0 286deg,var(--c2) 0 331deg,var(--c3) 0);
+    background-size: var(--s) calc(var(--s)/0.577);
+  }

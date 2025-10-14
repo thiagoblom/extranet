@@ -1,0 +1,60 @@
+/* Centralizando o conteúdo e aplicando as cores adequadas */
+.error-dialog {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+}
+
+.error-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.error-icon {
+  margin-bottom: 20px;
+}
+
+/* Estilos para títulos */
+.error-title {
+  color: #d9534f; /* Vermelho para erros */
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.success-title {
+  color: #5cb85c; /* Verde para sucesso */
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+/* Estilos para textos */
+.error-text {
+  font-size: 16px;
+  color: #6c757d;
+  margin-bottom: 20px;
+}
+
+/* Estilos dos botões */
+.error-btn, .success-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.error-btn {
+  background-color: #d9534f; /* Botão vermelho */
+  color: white;
+}
+
+.success-btn {
+  background-color: #5cb85c; /* Botão verde */
+  color: white;
+}
+
+.error-btn:hover, .success-btn:hover {
+  opacity: 0.9;
+}
